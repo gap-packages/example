@@ -166,7 +166,7 @@
 ## 3.1 (2011-09-15)
 
 Appendix which was renamed from "Hints..." to "Guidelines..." and
-incorporated many advices to package authors and feedback on the
+incorporated much advice to package authors and feedback on the
 previous announcements of the first GAP 4.5 beta release and its
 subsequent update. It has new sections about package testing,
 licensing, upgrading the package to work with GAP 4.5 and, finally,
