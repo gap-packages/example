@@ -27,7 +27,7 @@ similar way.
 <P/>
 
 To install the &Example; package, unpack the archive file, which  should
-have a name of form <C>example-<A>XXX</A>.tar.gz</C> for some version number 
+have a name of the form <C>example-<A>XXX</A>.tar.gz</C> for some version number 
 <A>XXX</A>, by typing
 <P/>
 &nbsp;&nbsp;<C>gzip -dc example-<A>XXX</A>.tar.gz | tar xpv</C>
@@ -50,7 +50,7 @@ directory).
 </Item>
 </List>
 
-In the latter case one one must start &GAP; with the <C>-l</C> option,
+In the latter case one must start &GAP; with the <C>-l</C> option,
 e.g.&nbsp;if your private <F>pkg</F> directory is a subdirectory of 
 <F>mygap</F> in your home directory you might type:
 <P/>
