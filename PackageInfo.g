@@ -47,7 +47,7 @@ Date := "2025-06-20",
 ## see <https://spdx.org/ids> for an explanation what an SPDX ID is, and
 ## <https://spdx.org/licenses> for a list of supported licenses.
 ## You can also combine multiple licenses via SPDX License Expressions,
-## see <https://spdx.org/ids-how>, and more.
+## see <https://spdx.dev/learn/handling-license-info/>, and more.
 License := "GPL-2.0-or-later",
 
 PackageWWWHome :=
